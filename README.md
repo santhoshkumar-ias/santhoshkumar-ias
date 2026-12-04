@@ -23,7 +23,7 @@
 
 # 🙋‍♂️ About Me
 
-- 🎓 B.E. Computer Science and Engineering student.
+- 🎓 B.E. Computer Science and Engineering student..
 - 🏫 Studying at Saveetha Engineering College.
 - 📅 Expected Graduation: 2029.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
