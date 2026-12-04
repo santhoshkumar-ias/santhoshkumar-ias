@@ -166,10 +166,10 @@ Goals:
 
 # 🤝 Connect With Me
 
-- 💻 GitHub: YOUR_GITHUB_URL
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
-- 🌐 Portfolio: YOUR_PORTFOLIO_URL
-- 📧 Email: YOUR_EMAIL
+- 💻 GitHub: https://github.com/santhoshkumar-ias
+- 💼 LinkedIn: https://www.linkedin.com/in/santhosh-kumar-v-5b3056380
+- 🌐 Portfolio: https://santhoshofficial.vercel.app/
+- 📧 Email: santhoshkumarv36173@gmail.com
 
 ---
 
